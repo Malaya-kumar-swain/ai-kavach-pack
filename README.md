@@ -120,6 +120,10 @@ Run `kavach-pack new` for the full form, with every allowed value. JSON works to
 - [Vismriti](https://github.com/Malaya-kumar-swain/vismriti): DPDP consent and erasure for RAG and agents
 - [Nakli-Data](https://github.com/Malaya-kumar-swain/nakli-data): safe fake Indian personal data for testing
 
+## Author
+
+Built by **Malaya Kumar Swain**, Senior Technical Manager (AI) in Bengaluru, working on agentic and voice AI and Responsible AI. · [Website](https://malayakumarswain.com) · [LinkedIn](https://www.linkedin.com/in/malayakumarswain)
+
 ## License
 
 Apache-2.0
